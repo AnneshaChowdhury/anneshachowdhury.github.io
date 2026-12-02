@@ -168,6 +168,10 @@ section.s>h2{top:140px}
 .photo img{height:auto;object-fit:initial;object-position:initial}
 .hero{grid-template-columns:minmax(0,1fr) 360px}
 @media (max-width:900px){.hero{grid-template-columns:1fr}.photo{max-width:340px}}
+.go{display:block;margin-top:auto;padding-top:10px;font-family:var(--mono);font-size:12px;color:var(--accent)}
+.box span a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.box span a:hover{color:var(--glow)}
+.arrow:hover{color:var(--glow)}
 </style>
 </head>
 <body>
@@ -215,7 +219,7 @@ section.s>h2{top:140px}
       <p class="focus-note">I'm moving deeper into the training side: post-training, RL and alignment. I'm building projects in these areas and I'm open to roles that work on them.</p>
       <div class="chips"><span>LLM and agent evals</span><span>Benchmark design</span><span>LLM-as-judge reliability</span><span>Synthetic training data</span><span>RLHF, DPO, GRPO, RLVR</span><span>SFT and distillation</span><span>RL environments</span><span>Alignment and safety</span><span>Model behavior research</span><span>Foundation-model post-training</span><span>PySpark and Databricks at scale</span><span>Python</span></div>
     </div>
-    <div class="duo" style="margin-top:32px"><div class="rv box"><small>What I bring</small><b>Evals and benchmarks</b><span>Authored the BEACON and BEACON-II multimodal benchmarks, and building a benchmark for stratum, an LLM agent that classifies schema drift.</span></div><div class="rv box"><small>What I bring</small><b>Synthetic data</b><span>Architected a generative AI synthetic data service at Intuit to augment training sets for document models, and published two datasets on Hugging Face.</span></div><div class="rv box"><small>What I bring</small><b>Data at scale</b><span>PySpark and Databricks pipelines over terabytes of documents, and regulated data platforms at Citi and Verizon.</span></div><div class="rv box"><small>What I bring</small><b>Agents and verification</b><span>Built a seven-agent system at Acurelli and an agentic RAG system at Intuit, with published research on verifiable AI.</span></div></div>
+    <div class="duo" style="margin-top:32px"><div class="rv box"><small>What I bring</small><b>Evals and benchmarks</b><span>Authored the <a href="https://doi.org/10.5281/zenodo.17342704" target="_blank" rel="noopener">BEACON</a> and <a href="https://doi.org/10.5281/zenodo.17859391" target="_blank" rel="noopener">BEACON-II</a> multimodal benchmarks, and building a benchmark for <a href="https://github.com/AnneshaChowdhury/stratum" target="_blank" rel="noopener">stratum</a>, an LLM agent that classifies schema drift.</span></div><div class="rv box"><small>What I bring</small><b>Synthetic data</b><span>Architected a generative AI synthetic data service at Intuit to augment training sets for document models, and published two datasets on Hugging Face: <a href="https://huggingface.co/datasets/AnneshaChowdhury/Crisis-QA" target="_blank" rel="noopener">Crisis-QA</a> and <a href="https://huggingface.co/datasets/AnneshaChowdhury/gridguard-instruct" target="_blank" rel="noopener">GridGuard-Instruct</a>.</span></div><div class="rv box"><small>What I bring</small><b>Data at scale</b><span>PySpark and Databricks pipelines over terabytes of documents, and regulated data platforms at Citi and Verizon.</span></div><div class="rv box"><small>What I bring</small><b>Agents and verification</b><span>Built a seven-agent system at <a href="https://acurelli.com" target="_blank" rel="noopener">Acurelli</a> and an agentic RAG system at Intuit, with published research on verifiable AI.</span></div></div>
   </div>
 </section>
 
@@ -231,21 +235,25 @@ section.s>h2{top:140px}
       <h3><a href="https://acurelli.com" target="_blank" rel="noopener">Acurelli</a> <span class="badge">founder, open source</span></h3>
       <p>Document trust and data governance for RAG and AI systems. A seven-agent system on Claude Opus handles PII detection, governance checks, real-time data quality monitoring and an MCP server interface, with a FastAPI backend and dashboard. It is aimed at pre-seed and seed AI teams that have to show how data moves through their pipelines.</p>
       <div class="tags"><span>Claude Opus</span><span>multi-agent</span><span>MCP</span><span>FastAPI</span><span>PySpark</span><span>Pinecone</span></div>
+      <a class="arrow" href="https://acurelli.com" target="_blank" rel="noopener">Visit acurelli.com →</a>
     </div>
     <div class="rv item">
       <h3><a href="https://github.com/AnneshaChowdhury/isobar" target="_blank" rel="noopener">isobar</a> <span class="badge">open source</span></h3>
       <p>Institutional-grade weather trading for prediction markets. It uses weather forecasts for market research and runs in paper-trading mode only.</p>
       <div class="tags"><span>Python</span><span>forecasting</span><span>paper trading</span></div>
+      <a class="arrow" href="https://github.com/AnneshaChowdhury/isobar" target="_blank" rel="noopener">View on GitHub →</a>
     </div>
     <div class="rv item">
       <h3><a href="https://github.com/AnneshaChowdhury/stratum" target="_blank" rel="noopener">stratum</a> <span class="badge">open source</span></h3>
       <p>An LLM agent that infers schemas, models data and classifies schema drift. Tests are in place and a benchmark is in progress.</p>
       <div class="tags"><span>Python</span><span>LLM agents</span><span>schema drift</span></div>
+      <a class="arrow" href="https://github.com/AnneshaChowdhury/stratum" target="_blank" rel="noopener">View on GitHub →</a>
     </div>
     <div class="rv item">
       <h3><a href="https://github.com/AnneshaChowdhury/beacon" target="_blank" rel="noopener">beacon</a> <span class="badge">open source</span></h3>
       <p>A unified workflow inbox that pulls work from separate tools into one place. It is unrelated to the BEACON research benchmarks listed under Research.</p>
       <div class="tags"><span>workflow</span><span>automation</span></div>
+      <a class="arrow" href="https://github.com/AnneshaChowdhury/beacon" target="_blank" rel="noopener">View on GitHub →</a>
     </div>
   </div>
 </section>
@@ -253,12 +261,15 @@ section.s>h2{top:140px}
 <section class="s" id="open-source" role="tabpanel" aria-labelledby="t-open-source" hidden>
   <h2>Open source and filings</h2>
   <div class="duo">
-    <a class="rv box" href="https://acurelli.com" target="_blank" rel="noopener"><small>Open source</small><b>Acurelli</b><span>Document trust and governance layer for RAG and AI systems, with a seven-agent system, PII detection and an MCP server.</span></a>
-    <a class="rv box" href="https://huggingface.co/datasets/AnneshaChowdhury/Crisis-QA" target="_blank" rel="noopener"><small>Dataset</small><b>Crisis-QA</b><span>Question answering over crisis and critical infrastructure scenarios.</span></a>
-    <a class="rv box" href="https://huggingface.co/datasets/AnneshaChowdhury/gridguard-instruct" target="_blank" rel="noopener"><small>Dataset</small><b>GridGuard-Instruct</b><span>Instruction data for autonomous power grid operations.</span></a>
+    <a class="rv box" href="https://github.com/AnneshaChowdhury/isobar" target="_blank" rel="noopener"><small>GitHub repository</small><b>isobar</b><span>Institutional-grade weather trading for prediction markets. Paper-trading only.</span><span class="go">View on GitHub →</span></a>
+    <a class="rv box" href="https://github.com/AnneshaChowdhury/stratum" target="_blank" rel="noopener"><small>GitHub repository</small><b>stratum</b><span>LLM agent that infers schemas, models data and classifies schema drift. Benchmark in progress.</span><span class="go">View on GitHub →</span></a>
+    <a class="rv box" href="https://github.com/AnneshaChowdhury/beacon" target="_blank" rel="noopener"><small>GitHub repository</small><b>beacon</b><span>Unified workflow inbox that pulls work from separate tools into one place.</span><span class="go">View on GitHub →</span></a>
+    <a class="rv box" href="https://acurelli.com" target="_blank" rel="noopener"><small>Open source</small><b>Acurelli</b><span>Document trust and governance layer for RAG and AI systems, with a seven-agent system, PII detection and an MCP server.</span><span class="go">Visit acurelli.com →</span></a>
+    <a class="rv box" href="https://huggingface.co/datasets/AnneshaChowdhury/Crisis-QA" target="_blank" rel="noopener"><small>Dataset</small><b>Crisis-QA</b><span>Question answering over crisis and critical infrastructure scenarios.</span><span class="go">View on Hugging Face →</span></a>
+    <a class="rv box" href="https://huggingface.co/datasets/AnneshaChowdhury/gridguard-instruct" target="_blank" rel="noopener"><small>Dataset</small><b>GridGuard-Instruct</b><span>Instruction data for autonomous power grid operations.</span><span class="go">View on Hugging Face →</span></a>
     <div class="rv box"><small>Regulatory filing</small><b>FERC Docket RM26-4-000</b><span>Public comment on grid interconnection policy.</span></div>
     <div class="rv box"><small>Regulatory filing</small><b>DOE-HQ-2026-1123</b><span>Response to the DOE request for information on bulk-power system security.</span></div>
-    <a class="rv box" href="https://github.com/AnneshaChowdhury?tab=repositories" target="_blank" rel="noopener" style="grid-column:1/-1"><small>GitHub</small><b>All public repositories</b><span>Evaluations, synthetic data and judge reliability for LLM systems, plus data engineering and agent tooling.</span></a>
+    <a class="rv box" href="https://github.com/AnneshaChowdhury?tab=repositories" target="_blank" rel="noopener" style="grid-column:1/-1"><small>GitHub</small><b>All public repositories</b><span>Evaluations, synthetic data and judge reliability for LLM systems, plus data engineering and agent tooling.</span><span class="go">See all repositories →</span></a>
   </div>
 </section>
 
